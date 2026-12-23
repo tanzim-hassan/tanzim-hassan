@@ -6,6 +6,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Passionate+Full+Stack+Developer;AI+Engineering+Enthusiast;Interested+in+Medical+Research" alt="Typing SVG" />
 </p>
 
+<h3>💫 About Me </h3>
+
+🌱 I am a curious and passionate technology enthusiast who loves exploring how technology can solve real-world problems. My interests lie at the intersection of Software Engineering, Artificial Intelligence, and Applied Research. My vision is to become a leading Applied Scientist and Engineer, pushing the boundaries of technological innovation and transforming research ideas into practical solutions that address real-world challenges. I aspire to contribute to society through meaningful innovations that improve lives and create a better future.
 
 💻 I'm currently building full-stack applications with React.js, Next.js, TypeScript, Node.js, and Express.js.
 
@@ -19,11 +22,7 @@
 
 🤝 Open to collaborating on Full-Stack Development, AI/ML, and Research Projects.
 
-<h3 align="left">🌐 Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/tanjim-hasan-dev/" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
+💼 Connect with me: [LinkedIn](https://www.linkedin.com/in/tanjim-hasan-dev/) | [Email](mailto:ttanjim.hasan01@gmail.com)
   
 </p>
 
