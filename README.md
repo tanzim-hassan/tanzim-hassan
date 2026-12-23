@@ -16,7 +16,7 @@
 
 🌱 Exploring AI Engineering, SaaS Development, and Scalable Backend Architecture.
 
-🛰️ Interested in AI/ML, Deep Learning, and Medical Research.
+🛰️ Interested in AI/ML, Deep Learning, Medical and Cyber Research.
 
 💬 Ask me about JavaScript, TypeScript, C++, React.js, Express.js, PostgreSQL, and Machine Learning.
 
