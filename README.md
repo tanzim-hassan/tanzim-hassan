@@ -23,8 +23,7 @@
 🤝 Open to collaborating on Full-Stack Development, AI/ML, and Research Projects.
 
 💼 Connect with me: [LinkedIn](https://www.linkedin.com/in/tanjim-hasan-dev/) | [Email](mailto:ttanjim.hasan01@gmail.com)
-  
-</p>
+
 
 <h3>🛠️ Technology Stack</h3>
 
@@ -64,7 +63,10 @@
 <h3>🐍 Contribution Snake</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tanzim-hassan/tanzim-hassan/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation" />
+  <img
+    src="https://raw.githubusercontent.com/tanzim-hassan/tanzim-hassan/output/github-contribution-grid-snake.svg"
+    alt="Contribution Snake Animation"
+  />
 </p>
 
 <h3>💻 Random Dev Quote</h3>
