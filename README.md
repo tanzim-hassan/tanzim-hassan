@@ -1,10 +1,7 @@
-
-
-<h1 align="center">
-Hi 👋, I'm Tanzim Hassan
-<br>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=Passionate+Full+Stack+Developer;AI+Engineering+Enthusiast;Interested+in+Medical+Research" alt="Typing SVG" />
-</h1>
+<div align="center">
+  <h1>Hi 👋, I'm Tanjim Hasan</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&height=50&center=true&vCenter=true&lines=Passionate+Full+Stack+Developer;AI+Engineering+Enthusiast;Interested+in+Medical+Research" alt="Typing SVG" />
+</div>
 
 <h3>💫 About Me </h3>
 
