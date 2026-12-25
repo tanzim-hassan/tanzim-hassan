@@ -1,3 +1,11 @@
+<p align="center">
+  <img
+    src="./Tanzim Hassan.jpeg"
+    alt="Tanjim Hasan - Backend Developer"
+    width="100%"
+  />
+</p>
+
 <div align="center">
   <h1>Hi 👋, I'm Tanzim Hassan</h1>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=500&height=50&center=true&vCenter=true&lines=Passionate+Full+Stack+Developer;AI+Engineering+Enthusiast;Interested+in+Medical+Research" alt="Typing SVG" />
